@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Kaggle credentials — never commit these
+kaggle.json
+
+# Dataset (large, downloadable — don't commit)
+data/
+*.csv
+
+# Model checkpoints
+*.h5
+*.keras
+
+# OS
+.DS_Store
